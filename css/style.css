@@ -1,0 +1,54 @@
+@font-face
+{
+    font-family:Inter;
+    src: url("../fonts/Inter_24pt-Medium.ttf") format("TrueType");
+    font-weight: 500;
+    font-style:normal;
+    font-display:swap;
+}
+
+/*Reset basico no css*/
+
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+/*Comeco do estilo no header*/
+
+header
+{
+    display:inline-flex;
+}
+
+header img
+{
+    margin:26px 0 0 112px;
+}
+
+
+header p
+{
+    font-size:18px;
+    color:#3a404e;
+    font-family:"Inter",sans-serif;
+    margin:28px 119px 0 8px;
+}
+
+
+header nav a
+{
+    font-family:"Inter", sans-serif;
+    font-size:16px;
+    text-decoration:none;
+    display:inline-flex;
+    color:#667085;
+    margin:28px 32px 0 0;
+}
+
+header nav span a
+{
+    margin-left:380px;
+}
+
