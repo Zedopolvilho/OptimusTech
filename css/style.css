@@ -64,3 +64,36 @@ header nav span a
     padding: 20px;
 }
 
+/*Fim da estilizacao do header*/
+
+/*Inicio da estilizacao da primeira secao*/
+
+section p
+{
+    font-size:16px;
+    font-family:"Inter", sans-serif;
+    text-align:center;
+    color:#8e2424;
+    margin:96px 0 0 0;
+}
+
+section h1
+{
+    font-size:48px;
+    font-family:"Inter", sans-serif;
+    text-align:center;
+    color:#101828;
+    margin:24px 0 0 0;
+}
+
+section span p
+{
+    font-size:20px;
+    font-family:"Inter", sans-serif;
+    color:#667085;
+    line-height:30px; 
+    width:792px;
+    margin:24px auto;
+}
+
+/*Fim da estilizacao da primeira secao*/
