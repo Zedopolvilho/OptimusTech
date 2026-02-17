@@ -103,6 +103,8 @@ section span p
 .flexing
 {
     display:flex;
+    width:1216px;
+    height:192px;
 }
 
 section h2
@@ -110,6 +112,37 @@ section h2
     font-size:60px;
     font-family:"Inter",sans-serif;
     color:#8e2424;
-    margin: 112px;
-    width:105px;
+    width:280px;
+    height:72px;
+    margin: 107px 0 0 112px;
 }
+
+.sec1
+{
+    text-align:left;
+    margin:12px 0 0 112px;
+    font-family:"Inter", sans-serif;
+    font-size:18px;
+    color:#101828;
+    width:280px;
+    line-height:28px;
+}
+
+.sec2
+{
+    text-align:left;
+    margin:12px 0 0 112px;
+    font-family:"Inter", sans-serif;
+    font-size:16px;
+    color:#667085;
+    width:280px;
+    line-height:28px;
+}
+
+div
+{
+    width:320px;
+    height:168px;
+}
+
+/*Fim da estilizacao da segunda secao*/
