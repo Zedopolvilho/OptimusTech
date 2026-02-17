@@ -97,3 +97,19 @@ section span p
 }
 
 /*Fim da estilizacao da primeira secao*/
+
+/*Inicio da estilizacao da segunda secao*/
+
+.flexing
+{
+    display:flex;
+}
+
+section h2
+{
+    font-size:60px;
+    font-family:"Inter",sans-serif;
+    color:#8e2424;
+    margin: 112px;
+    width:105px;
+}
