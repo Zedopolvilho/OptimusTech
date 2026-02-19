@@ -66,7 +66,7 @@ header nav span a
 
 /*Fim da estilizacao do header*/
 
-/*Inicio da estilizacao da primeira secao*/
+/*Inicio da estilizacao da primeira sessao*/
 
 section p
 {
@@ -96,9 +96,9 @@ section span p
     margin:24px auto;
 }
 
-/*Fim da estilizacao da primeira secao*/
+/*Fim da estilizacao da primeira sessao*/
 
-/*Inicio da estilizacao da segunda secao*/
+/*Inicio da estilizacao da segunda sessao*/
 
 .flexing
 {
@@ -145,4 +145,43 @@ div
     height:168px;
 }
 
-/*Fim da estilizacao da segunda secao*/
+/*Fim da estilizacao da segunda sessao*/
+
+/*Inicio da estilizacao da terceira sessao*/
+
+.section-3-p
+{
+    background-color:rgba(142,36,36,0.05);
+    font-size:14px;
+    margin: 300px auto 0;
+    width:128px;
+    height: 28px;
+    line-height: 28px;
+    border-radius: 16px;
+    display:block;
+    text-align:center;
+}
+
+.section-3-h3
+{
+    font-family:"Inter",sans-serif;
+    font-size:36px;
+    text-align: center;
+    margin:16px 0 0 0;
+    color:#101828;
+}
+
+.section-3-p-1
+{
+    color:#667085;
+    margin: 25px 0 0 0;
+    font-size:20px;
+}
+
+.section-img
+{
+    margin: 64px auto 0;
+    display:block;
+}
+
+/*Final da estilizacao da terceira sessao*/
