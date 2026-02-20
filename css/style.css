@@ -185,3 +185,53 @@ div
 }
 
 /*Final da estilizacao da terceira sessao*/
+
+/**/
+
+.div-initial
+{
+    margin: 64px auto 0;
+    width: 768px;
+    height: 358px;
+}
+
+.div-h3-4
+{
+    margin: 64px auto 32px;
+    width:768px;
+    height: 30px;
+    font-family:"Inter",sans-serif;
+    font-size:20px;
+}
+
+.div-span-4
+{
+    margin: 0 auto 24px;
+    border:1px #eaecf0 solid;
+    border-radius:16px;
+    width:768px;
+    height:136px;
+}
+
+.div-span1-4
+{
+    margin: 24px auto 0;
+    width:720px;
+    height: 28px;
+    font-family:"Inter",sans-serif;
+    font-size:18px;
+}
+
+.div-span2-4
+{
+    margin: 32px auto 0;
+    width:720px;
+    height: 24px;
+    font-family:"Inter",sans-serif;
+    color:#667085;
+}
+
+.span-size
+{
+    margin-right:24px ;
+}
