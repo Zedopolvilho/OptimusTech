@@ -235,3 +235,56 @@ div
 {
     margin-right:24px ;
 }
+
+/**/
+
+/**/
+
+.div-1
+{
+    width:1216px;
+    height: 404px;
+    background-color: rgba(195, 25, 25, 0.03);
+    margin: 200px auto 0;
+    border-radius:16px;
+}
+
+.div-1-2{
+    width:1088px;
+    height: 124px;
+    margin: 0 auto 0;
+    text-align: center;
+}
+
+.div-1-2-span
+{
+    line-height: 64px;
+    font-family:"Inter",sans-serif;
+    font-size:14px;
+    color:#8e2424;
+}
+
+.div-1-2-span1
+{
+    font-family:"Inter",sans-serif;
+    font-size:36px;
+}
+
+.div-img
+{
+    margin: 100px auto 16px;
+}
+
+.div-span-5
+{
+    font-family:"Inter",sans-serif;
+    font-size:16px;
+    color:#101828;
+}
+
+.div-span-6
+{
+    font-family:"Inter",sans-serif;
+    font-size:14px;
+    color:#667085;
+}
