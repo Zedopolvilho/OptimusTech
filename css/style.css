@@ -188,6 +188,13 @@ div
 
 /**/
 
+.div-initial
+{
+    margin: 64px auto 0;
+    width: 768px;
+    height: 358px;
+}
+
 .div-h3-4
 {
     margin: 64px auto 32px;
