@@ -288,3 +288,68 @@ div
     font-size:14px;
     color:#667085;
 }
+
+
+.div-1-6
+{
+    width:1440px;
+    height:430px;
+    margin: 96px auto 0;
+    text-align:center;
+    background-color:#f9fafb;
+}
+
+.div-2-6
+{
+    width:832px;
+    height:182px;
+    margin: 96px auto;
+    text-align:center;
+}
+
+.div-3-6
+{
+    width:768px;
+    height:94px;
+    text-align: center;
+}
+
+footer h3
+{
+    font-family:"Inter",sans-serif;
+    font-size:36px;
+    color:#101828;
+    margin-bottom:20px;
+}
+
+footer button
+{
+    background-color: #8e2424;
+    border-radius:8px;
+    width:116px;
+    height:48px;
+    color:#ffffff;
+}
+
+.footer-span-1
+{
+    font-family:"Inter",sans-serif;
+    font-size:20px;
+    color:#667085;
+}
+
+.footer-span-2
+{
+    font-family:"Inter",sans-serif;
+    font-size:16px;
+    display:block;
+    margin-top:32px;
+}
+
+footer input
+{
+    margin-top:40px;
+    width:360px;
+    height: 30px;
+}
+
