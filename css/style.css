@@ -20,6 +20,8 @@ header div
     display:flex;
 }
 
+/*Classe do header em ordem*/
+
 .div-1
 {
     width:1280px;
@@ -49,11 +51,12 @@ header div
     color:#ffffff;
 }
 
+/*Estilizacao das tags dentro do header*/
+
 header div img
 {
     width:27px;
     height:26px;
-
     margin: 8px 0 0 32px;
 }
 
@@ -77,3 +80,4 @@ header div a
     color:#667085;
     margin:4px 32px 0 0;
 }
+
