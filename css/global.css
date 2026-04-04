@@ -1,0 +1,31 @@
+@font-face
+{
+    font-family:Inter;
+    src:url("../fonts/Inter_24pt-Medium.ttf")format("TrueType");
+    font-display:swap;
+    font-style: normal;
+}
+
+:root
+{
+    --primary-color:#101828;
+    --secondary-color:#667085;
+    --terciary-color:#3a404e;
+    --quartenary-color:#ffffff;
+
+    --background-primary-color:#8e2424;
+
+    --primary-weight:500;
+}
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+    font-family:"Inter",sans-serif;
+}
