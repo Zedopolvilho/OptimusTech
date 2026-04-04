@@ -12,10 +12,13 @@
     --secondary-color:#667085;
     --terciary-color:#3a404e;
     --quartenary-color:#ffffff;
+    --quintenary-color:#8e2424;
 
     --background-primary-color:#8e2424;
 
     --primary-weight:500;
+    --secondary-weight:600;
+    --terciary-weight:400;
 }
 
 *
