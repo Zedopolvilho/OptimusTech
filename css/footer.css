@@ -45,6 +45,7 @@ footer button
     border-radius:8px;
     font-size:16px;
     font-weight: var(--primary-weight);
+    cursor:pointer;
 }
 
 footer small
