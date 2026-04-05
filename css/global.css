@@ -13,9 +13,14 @@
     --terciary-color:#3a404e;
     --quartenary-color:#ffffff;
     --quintenary-color:#8e2424;
+    --sextenary-color:rgba(142,36,36,0.05);
 
     --background-primary-color:#8e2424;
+    --background-secondary-color:rgba(195, 25, 25, 0.03);
 
+    --tracing-primary-color:#eaecf0;
+    --tracing-secondary-color:#ffffff;
+    
     --primary-weight:500;
     --secondary-weight:600;
     --terciary-weight:400;

@@ -33,3 +33,201 @@
     color:var(--secondary-color);
     text-align: center;
 }
+
+.container-2
+{
+    width:100%;
+    height: 288px;
+    display:flex;
+    flex-direction: row;
+    gap:32px;
+    justify-content: center;
+}
+
+.container-2 div
+{
+    width:280px;
+    height: 192px;
+    display:flex;
+    flex-direction:column;
+}
+
+.container-2 div h2
+{
+    font-size:60px;
+    color:var(--quintenary-color);
+    font-weight: var(--secondary-weight);
+    margin-bottom: 12px;
+}
+
+.container-2 div small
+{
+    font-size:18px;
+    color:var(--primary-color);
+    font-weight: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.container-2 div p
+{
+    font-size:16px;
+    color:var(--secondary-color);
+    font-weight: var(--terciary-color);
+}
+
+.container-3
+{
+    width:100%;
+    height: 1798px;
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+}
+
+.container-3 small
+{
+    font-size:14px;
+    width:125px;
+    height: 28px;
+    background-color:var(--sextenary-color);
+    text-align: center;
+    line-height: 28px;
+    border-radius:16px;
+    color:var(--quintenary-color);
+    font-weight:var(--primary-weight);
+    margin-bottom:16px;
+}
+
+.container-3 h2
+{
+    font-size:36px;
+    font-weight: var(--secondary-weight);
+    color:var(--primary-color);
+    margin-bottom:20px;
+}
+
+.container-3 p
+{
+    font-size:20px;
+    color:var(--secondary-color);
+    font-weight: var(--tericary-weight);
+}
+
+.container-3 img
+{
+    margin-top:64px;
+}
+
+
+.card-jobs
+{
+    width:768px;
+    margin-top:64px;
+}
+
+.card-jobs span
+{
+    font-size:20px;
+    font-weight: var(--primary-weight);
+    color:var(--primary-color);
+    margin-bottom:32px;
+    display:block;
+}
+
+.card-jobs div
+{
+    width:100%;
+    height: 136px;
+    display:flex;
+    gap:32px;
+    flex-direction: column;
+    border:1px var(--tracing-primary-color) solid;
+    border-radius:16px;
+    padding:0 24px;
+    margin-bottom:24px;
+}
+
+.container-3 .card-jobs div h2
+{
+    margin:0;
+    font-size: 18px;
+    font-weight: var(--primary-weight);
+    color:var(--primary-color);
+    margin-top:24px;
+}
+
+.card-jobs div span
+{
+    display:flex;
+    flex-direction:row;
+    gap:24px;
+}
+
+.card-jobs div p
+{
+    font-size:16px;
+    font-weight: var(--primary-weight);
+    color:var(--secondary-color);
+}
+
+.container-4
+{
+    width:100%;
+    height: 500px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container-4 div
+{
+    display:flex;
+    flex-direction:column;
+    width:1216px;
+    height: 404px;
+    border:1px var(--tracing-secondary-color) solid;
+    border-radius:16px;
+    align-items: center;
+    background-color: var(--background-secondary-color);
+}
+
+.container-4 div h2
+{
+    font-size:14px;
+    font-weight: var(--secondary-weight);
+    color:var(--quintenary-color);
+    margin-top:64px;
+}
+
+.container-4 div p
+{
+    width:1088px;
+    font-size:36px;
+    color:var(--primary-color);
+    font-weight: var(--primary-weight);
+    text-align: center;
+    margin-top:16px;
+}
+
+.container-4 div img
+{
+    width:56px;
+    height: 56px;
+    margin-top:32px;
+}
+
+.container-4 div small
+{
+    font-size:16px;
+    color:var(--primary-color);
+    font-weight: var(--primary-weight);
+    margin-top:16px;
+}
+
+.container-4 div span
+{
+    font-size:14px;
+    font-weight: var(--terciary-color);
+    color:var(--secondary-color);
+    margin-top:4px;
+}
